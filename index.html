@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>کافه ممزی</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════ [A] نوار بالا ═══════════
+       دکمه‌ها از js/config.js (بخش 2) ساخته می‌شوند -->
+  <header class="top">
+    <div class="brand" id="brand"></div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ [B] صفحهٔ اصلی ═══════════ (متن‌ها: config.js بخش 3) -->
+    <section id="home" class="page page--dark">
+      <div class="home">
+        <div class="home__text">
+          <h1 id="homeTitle"></h1>
+          <div id="homeParagraphs"></div>
+        </div>
+        <div class="home__orb">
+          <div class="orb" data-orb id="homeOrb" title="گفتگو با هوش مصنوعی"></div>
+          <div class="caption" id="homeOrbCaption"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ [C] منو ═══════════ (محصولات: js/menu-data.js) -->
+    <section id="menu" class="page page--light">
+      <h2 class="title" id="menuTitle"></h2>
+      <div class="cats" id="cats"></div>      <!-- نوار دسته‌بندی -->
+      <div class="grid" id="grid"></div>      <!-- باکس محصولات -->
+    </section>
+
+    <!-- ═══════════ [D] هوش مصنوعی ═══════════ (کلید و تنظیمات: config.js بخش 5) -->
+    <section id="ai" class="page page--dark">
+
+      <!-- مرحلهٔ ۱: گوی + اینپوت -->
+      <div class="ai-intro" id="aiIntro">
+        <div class="orb" data-orb></div>
+        <div class="caption" id="aiReady"></div>
+        <form class="input" id="introForm">
+          <input id="introInput" autocomplete="off">
+          <button type="submit" aria-label="ارسال">➤</button>
+        </form>
+        <p class="hint" id="aiHint"></p>
+      </div>
+
+      <!-- مرحلهٔ ۲: چت (بعد از Enter باز می‌شود) -->
+      <div class="chat" id="chat">
+        <div class="chat__head">
+          <div class="orb orb--mini" data-orb></div>
+          <div><b id="chatName"></b><small id="chatSub"></small></div>
+        </div>
+        <div class="chat__msgs" id="msgs"></div>
+        <form class="input" id="chatForm">
+          <input id="chatInput" autocomplete="off">
+          <button type="submit" aria-label="ارسال">➤</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ═══════════ [E] ارتباط با ما ═══════════ (اطلاعات: config.js بخش 6) -->
+    <section id="contact" class="page page--light">
+      <h2 class="title" id="contactTitle"></h2>
+      <div class="contact" id="contactList"></div>
+    </section>
+
+  </main>
+
+  <footer id="footer"></footer>
+
+  <!-- ترتیب اسکریپت‌ها مهم است؛ جابه‌جایشان نکن -->
+  <script src="js/config.js"></script>
+  <script src="js/system-prompt.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/orb.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
